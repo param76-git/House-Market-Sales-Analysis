@@ -76,8 +76,8 @@ This project analyzes historical housing market sales data using SQL and Power B
 ## 📂 Repository Structure
 
 ```
-│── SQL Queries
-│── Housing Data
+│── SQL
+│── Data
 │── Power BI Dashboard (.pbix)
 │── Dashboard Report (PDF)
 │── README.md
